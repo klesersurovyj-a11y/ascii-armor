@@ -3,16 +3,16 @@
      follow the system too. */
   color-scheme: light dark;
 
-  --bg: #f4f4f7;
-  --fg: #14161c;
-  --muted: #6b6f7a;
+  --bg: #040708;
+  --fg: #e4eeeb;
+  --muted: #788c8a;
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --bg: #10131a;
-    --fg: #f2f4f8;
-    --muted: #9aa0ad;
+    --bg: #040708;
+    --fg: #e4eeeb;
+    --muted: #788c8a;
   }
 }
 
